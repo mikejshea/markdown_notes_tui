@@ -1,0 +1,191 @@
+Screen {
+    layout: vertical;
+}
+
+#main {
+    height: 1fr;
+    layout: horizontal;
+}
+
+#top-actions {
+    height: 4;
+    align: right middle;
+    padding: 0 1;
+}
+
+#resource-stack {
+    width: 1fr;
+    height: 4;
+}
+
+.resource-row {
+    height: 2;
+    align: left top;
+}
+
+#cpu-key,
+#mem-key {
+    width: 5;
+    color: $text-muted;
+    content-align: left middle;
+}
+
+#cpu-value,
+#mem-value {
+    width: 12;
+    color: $text-muted;
+    content-align: left middle;
+}
+
+#cpu-spark,
+#mem-spark {
+    width: 26;
+    height: 1;
+    margin-left: 1;
+}
+
+#cpu-spark.spark-low {
+    color: $success;
+}
+
+#cpu-spark.spark-medium {
+    color: $warning;
+}
+
+#cpu-spark.spark-high {
+    color: $error;
+}
+
+#resource-stats.stats-low {
+    color: $success;
+}
+
+#resource-stats.stats-medium {
+    color: $warning;
+}
+
+#resource-stats.stats-high {
+    color: $error;
+}
+
+#top-actions Button {
+    height: 3;
+    min-width: 14;
+    margin-left: 1;
+    background: $panel;
+    color: $text;
+    border: solid $boost;
+}
+
+#left-pane {
+    width: 26;
+    border: solid $primary;
+    layout: vertical;
+}
+
+#tree-actions {
+    height: 3;
+    align: center middle;
+    padding: 0 1;
+}
+
+#tree-actions Button {
+    min-width: 10;
+    width: auto;
+}
+
+#new-file {
+    margin-right: 1;
+}
+
+#tree-actions-secondary {
+    height: 3;
+    align: center middle;
+    padding: 0 1;
+}
+
+#tree-actions-secondary Button {
+    width: 1fr;
+}
+
+#tree-status {
+    height: 1;
+    padding: 0 1;
+    color: $text-muted;
+}
+
+#notes-tree {
+    height: 1fr;
+}
+
+#center-pane {
+    width: 1fr;
+    border: solid $primary;
+    layout: vertical;
+}
+
+#open-tabs {
+    dock: top;
+    height: 3;
+}
+
+#editor {
+    height: 1fr;
+}
+
+#right-pane {
+    width: 45;
+    border: solid $primary;
+    padding: 1;
+    overflow: hidden;
+}
+
+.preview-hidden #right-pane {
+    display: none;
+}
+
+#preview {
+    height: 1fr;
+    overflow-y: auto;
+    scrollbar-size-vertical: 0;
+    scrollbar-size-horizontal: 0;
+}
+
+#actions {
+    dock: bottom;
+    height: 5;
+    layout: vertical;
+    padding: 0 1 1 1;
+}
+
+#actions-buttons {
+    height: 2;
+    align: right middle;
+}
+
+#actions-spacer {
+    width: 100%;
+    height: 1fr;
+    color: $text-muted;
+    content-align: left middle;
+    padding: 0 1;
+}
+
+#actions-buttons Button {
+    margin-left: 1;
+}
+
+.distraction-free Header,
+.distraction-free Footer,
+.distraction-free #top-actions,
+.distraction-free #left-pane,
+.distraction-free #right-pane,
+.distraction-free #actions,
+.distraction-free #open-tabs {
+    display: none;
+}
+
+.distraction-free #center-pane {
+    width: 1fr;
+    border: none;
+}
